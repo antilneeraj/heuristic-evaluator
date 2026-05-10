@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Models & data
+ai-service/models/*.pt
+ai-service/models/*.pth
+ai-service/data/
+ai-service/runs/
+ai-service/datasets/
+
+# Docker
+*.log
+
+# Node (frontend, future)
+node_modules/
+.next/
+
+# Java (backend, future)
+target/
+*.class
+*.jar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
