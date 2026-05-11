@@ -12,6 +12,8 @@ build/
 .mypy_cache/
 
 # Models & data
+ai-service/*.pt
+ai-service/*.pth
 ai-service/models/*.pt
 ai-service/models/*.pth
 ai-service/data/
