@@ -1,0 +1,20 @@
+# YOLOv8 dataset configuration for UI component detection
+path: ../data/ui_dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 12
+names:
+  0: button
+  1: input
+  2: navbar
+  3: text-block
+  4: image
+  5: icon
+  6: modal
+  7: card
+  8: checkbox
+  9: radio
+  10: dropdown
+  11: link
